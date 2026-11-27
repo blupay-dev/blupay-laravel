@@ -1,22 +1,26 @@
 # BluPay SDK for Laravel
 
-Version **0.1.0**. Requires Laravel 12 (PHP 8.2+) or Laravel 13 (PHP 8.3+), cURL and Composer 2. Uses BluPay's public v1 API at `https://blupay.me/api`.
+Version **0.1.1**. Requires Laravel 12 (PHP 8.2+) or Laravel 13 (PHP 8.3+), cURL and Composer 2. Uses BluPay's public v1 API at `https://blupay.me/api`.
 
 ## Install
 
-With the 0.1.0 source directory unpacked alongside your project:
+Install the tagged release from GitHub:
 
 ```sh
-composer config repositories.blupay-php '{"type":"path","url":"./blupay-php","options":{"versions":{"blupay/sdk-php":"0.1.0"}}}'
+composer config repositories.blupay-php vcs https://github.com/blupay-dev/blupay-php.git
+composer config repositories.blupay-laravel vcs https://github.com/blupay-dev/blupay-laravel.git
+composer require 'blupay/sdk-laravel:0.1.1'
+```
+
+With the 0.1.1 source directory unpacked alongside your project:
+
+```sh
+composer config repositories.blupay-php '{"type":"path","url":"./blupay-php","options":{"versions":{"blupay/sdk-php":"0.1.1"}}}'
 composer config repositories.blupay-laravel path ./blupay-laravel
 composer require 'blupay/sdk-laravel:@dev'
 ```
 
-The registry or Go module command below is used after the matching release is available at its package source. See the version and distribution status in the [BluPay integration docs](https://blupay.me/docs).
-
-```sh
-composer require blupay/sdk-laravel:^0.1
-```
+Distribution and registry status are listed in the [BluPay integration docs](https://blupay.me/docs#sdks).
 
 ## Create a test invoice
 
