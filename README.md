@@ -1,6 +1,6 @@
 # BluPay SDK for Laravel
 
-Version **0.1.0**. Requires Laravel 11 or 12, PHP 8.2+ with cURL and Composer 2. Uses BluPay's public v1 API at `https://blupay.me/api`.
+Version **0.1.0**. Requires Laravel 12 (PHP 8.2+) or Laravel 13 (PHP 8.3+), cURL and Composer 2. Uses BluPay's public v1 API at `https://blupay.me/api`.
 
 ## Install
 
